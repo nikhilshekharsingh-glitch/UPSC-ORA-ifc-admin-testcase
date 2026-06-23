@@ -1,0 +1,67 @@
+mutation updateReservation {
+  
+  updateVacancyReservation(
+    vacancyReservation : {
+      
+    
+  vacancyId : "vac_1769966299664_ej7xx1ugb"
+formData : {
+ reservation: {
+  category: {
+    enabled: true,
+    genderWiseSplit: true,
+    posts: [
+      { code: "GEN", type: "male", count: 5 },
+      { code: "GEN", type: "female", count: 5 },
+      { code: "GEN", type: "transgender", count: 5 },
+      { code: "OBC", type: "male", count: 5 },
+      { code: "OBC", type: "female", count: 5 },
+      { code: "OBC", type: "transgender", count: 5 },
+      { code: "SC", type: "male", count: 5 },
+      { code: "SC", type: "female", count: 5 },
+      { code: "SC", type: "transgender", count: 5 },
+      { code: "ST", type: "male", count: 5 },
+      { code: "ST", type: "female", count: 5 },
+      { code: "ST", type: "transgender", count: 5 },
+      { code: "EWS", type: "male", count: 5 },
+      { code: "EWS", type: "female", count: 5 },
+      { code: "EWS", type: "transgender", count: 30 }
+    ],
+    total: 100
+  },
+  pwbd: {
+    enabled: true,
+    totalPosts: 10,
+    backlogPosts: 0,
+    categorySplit: true,
+    posts: [
+      { code: "Visual_Disability", type: "Blindness", count: 2 },
+      { code: "Visual_Disability", type: "Low_Vision", count: 2 },
+      { code: "Hearing_Disability", count: 4 },
+      { code: "Locomotor_Disability", count: 2 }
+    ]
+  },
+  language: {
+    enabled: true,
+    posts: [
+      { code: "Hindi", count: 2 },
+      { code: "Bengali", count: 2 }
+    ]
+  },
+  gender: {
+    enabled: true,
+    posts: [
+      { code: "male", count: 2 },
+      { code: "female", count: 2 },
+      { code: "transgender", count: 2 }
+    ]
+  }
+}
+}
+}
+  ) {
+    vacancyId
+    vacancyNumber
+  }
+  
+}

@@ -1,0 +1,5 @@
+mvn clean verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar \
+  -Dsonar.projectKey=idc-admin \
+  -Dsonar.projectName='idc-admin' \
+  -Dsonar.host.url=http://localhost:9000 \
+  -Dsonar.token=sqp_b310204ba67e1df5749488ee23a37a1718749459

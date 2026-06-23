@@ -1,0 +1,541 @@
+# Vacancy Form Data - Section Wise
+
+---
+
+## Section 1: Eligibility
+
+```json
+"vacancyId" : "xx",
+"formData" : {
+"eligibility": {
+  "gender": {
+    "enabled": true,
+    "values": ["male", "female", "transgender"]
+  },
+  "category": {
+    "enabled": true,
+    "values": ["GEN", "OBC", "SC", "ST", "EWS"],
+    "obcNclOnly": false
+  },
+  "pwbd": {
+    "enabled": true,
+    "categories": {
+      "Visual_Disability": ["Blindness", "Low Vision"],
+      "Hearing_Disability": ["Hard of Hearing", "Deaf"],
+      "Locomotor_Disability": [
+        "Both Legs affected but not arms",
+        "Both Arms affected",
+        "One Leg affected (Right or Left)",
+        "One Arm affected (Right or Left)",
+        "Both Legs and both Arms affected",
+        "One Leg and One Arm affected",
+        "Cerebral Palsy",
+        "Both Legs and One Arm affected",
+        "Leprosy Cured",
+        "Dwarfism",
+        "Acid Attack Victims",
+        "Spinal Deformity (without neurological/limb dysfunction)",
+        "Spinal Injury (without neurological/limb dysfunction)"
+      ],
+      "Neurodevelopmental_Intellectual_Disabilities": [
+        "Autism Spectrum Disorder",
+        "Intellectual Disability",
+        "Specific Learning Disability",
+        "Mental Illness"
+      ],
+      "Multiple_Disabilities": ["Combination of two or more of the above categories"]
+    }
+  },
+  "language": {
+    "enabled": true,
+    "type": "Desirable",
+    "values": [
+      "Hindi", "Bengali", "Marathi", "Telugu", "Tamil", "Gujarati", "Urdu",
+      "Kannada", "Odia", "Malayalam", "Punjabi", "Assamese", "Maithili",
+      "Bhili/Bhilodi", "Santali", "Kashmiri", "Nepali", "Gondi", "Sindhi",
+      "Dogri", "Konkani", "Kurukh/Oraon", "Khandeshi", "Tulu", "Meitei (Manipuri)",
+      "Bodo", "Khasi", "Ho", "Garo", "Mundari", "Tripuri", "Mizo", "Korku",
+      "Savara", "Koya", "Lushai", "Halabi", "Munda", "Nishi", "Koli", "Adi",
+      "Karbi/Mikir", "Ladakhi", "Pali", "Kisan", "Ao", "Thado", "Lotha", "Dimasa", "Phom"
+    ]
+  }
+}
+}
+```
+
+---
+
+## Section 2: Reservation
+
+```json
+"vacancyId" : "xxx"
+formData : {
+"reservation": {
+  "category": {
+    "enabled": true,
+    "genderWiseSplit": true,
+    "posts": [
+      { "code": "GEN", "type": "male", "count": 5 },
+      { "code": "GEN", "type": "female", "count": 5 },
+      { "code": "GEN", "type": "transgender", "count": 5 },
+      { "code": "OBC", "type": "male", "count": 5 },
+      { "code": "OBC", "type": "female", "count": 5 },
+      { "code": "OBC", "type": "transgender", "count": 5 },
+      { "code": "SC", "type": "male", "count": 5 },
+      { "code": "SC", "type": "female", "count": 5 },
+      { "code": "SC", "type": "transgender", "count": 5 },
+      { "code": "ST", "type": "male", "count": 5 },
+      { "code": "ST", "type": "female", "count": 5 },
+      { "code": "ST", "type": "transgender", "count": 5 },
+      { "code": "EWS", "type": "male", "count": 5 },
+      { "code": "EWS", "type": "female", "count": 5 },
+      { "code": "EWS", "type": "transgender", "count": 30 }
+    ],
+    "total": 100
+  },
+  "pwbd": {
+    "enabled": true,
+    "totalPosts": 10,
+    "backlogPosts": 0,
+    "categorySplit": true,
+    "posts": [
+      { "code": "Visual_Disability", "type": "Blindness", "count": 2 },
+      { "code": "Visual_Disability", "type": "Low_Vision", "count": 2 },
+      { "code": "Hearing_Disability", "count": 4 },
+      { "code": "Locomotor_Disability", "count": 2 }
+    ]
+  },
+  "language": {
+    "enabled": true,
+    "posts": [
+      { "code": "Hindi", "count": 2 },
+      { "code": "Bengali", "count": 2 }
+    ]
+  },
+  "gender": {
+    "enabled": true,
+    "posts": [
+      { "code": "male", "count": 2 },
+      { "code": "female", "count": 2 },
+      { "code": "transgender", "count": 2 }
+    ]
+  }
+}
+}
+```
+
+---
+
+## Section 3: Age
+
+```json
+"age": {
+  "enabled": true,
+  "minAge": 18,
+  "maxAge": 56,
+  "categoryWise": {
+    "enabled": true,
+    "limits": [
+      { "code": "GEN", "max": 30 },
+      { "code": "OBC", "max": 33 },
+      { "code": "SC", "max": 35 },
+      { "code": "ST", "max": 35 },
+      { "code": "EWS", "max": 35 }
+    ]
+  },
+  "relaxations": {
+    "enabled": true,
+    "types": ["govtEmp", "PwBD", "ESM"],
+    "pwbd": { "mode": "common", "years": 10 },
+    "governmentEmployee": { "mode": "common", "years": 5 },
+    "exServiceman": { "mode": "common", "years": 5 }
+  },
+  "combinationRules": {
+    "enabled": true,
+    "rules": {
+      "id": "root",
+      "condition": "OR",
+      "rules": [
+        {
+          "id": "relax_1769966619880_20rgoa6kf",
+          "condition": "OR",
+          "rules": [
+            {
+              "id": "relax_1769966625524_cqic1er1a",
+              "type": "PWBD",
+              "typeId": "PWBD_COMMON",
+              "typeName": "All PwBD Categories",
+              "relaxationYears": 10,
+              "relaxationMonths": 0,
+              "notes": []
+            },
+            {
+              "id": "relax_1769966631572_o2jiukvcz",
+              "type": "GOVT_EMPLOYEE",
+              "typeId": "GOVT_EMP_COMMON",
+              "typeName": "All Government Employees",
+              "relaxationYears": 5,
+              "relaxationMonths": 0,
+              "notes": []
+            },
+            {
+              "id": "relax_1769966634258_lmbozb2u2",
+              "type": "CATEGORY",
+              "typeId": "ST",
+              "typeName": "ST",
+              "relaxationYears": 35,
+              "relaxationMonths": 0,
+              "notes": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+
+---
+
+## Section 4: Education
+
+```json
+"education": {
+  "essential": {
+    "enabled": true,
+    "criteria": {
+      "id": "root",
+      "condition": "OR",
+      "rules": [
+        {
+          "id": "rule_1769966673250_rsplrei06",
+          "condition": "AND",
+          "rules": [
+            {
+              "id": "rule_1769966678161_mhe29g0tu",
+              "type": "QUALIFICATION",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>Essential Qualification in B.Tech CS and Mechanical</p>"],
+              "degreeLevel": "Graduation-BE/BTech/AMIE/BSc (Engg)",
+              "degreeName": "Bachelor of Technology (BTech)",
+              "subjectSpecializations": [
+                {
+                  "subject": "Computer Science & Engineering",
+                  "specialization": ["AI", "ML", "DS"],
+                  "mediumOfStudy": ["English", "Hindi", "Bengali"]
+                },
+                {
+                  "subject": "Mechanical Engineering",
+                  "specialization": ["Material"],
+                  "mediumOfStudy": ["English", "Hindi", "Bengali", "Malyalam"]
+                }
+              ],
+              "universities": [
+                "UGC Recognized University",
+                "AICTE Approved Institution",
+                "Deemed University",
+                "IIT/NIT/IIIT",
+                "Central University"
+              ],
+              "division": ""
+            },
+            {
+              "id": "rule_1769966839920_uvfs1shdo",
+              "type": "EXPERIENCE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>5 years of experience of Senior development</p>"],
+              "durationYears": 5,
+              "durationMonths": 0,
+              "experienceDetails": [
+                {
+                  "fieldOfExperience": "Computer Science",
+                  "kindOfExperience": "Senior Developer",
+                  "organizationTypes": []
+                }
+              ],
+              "employmentTypes": [
+                "Teaching Experience",
+                "Research Experience",
+                "Administrative Experience",
+                "Industry Experience",
+                "Clinical Experience",
+                "Field Work Experience",
+                "Other"
+              ],
+              "organizationTypes": ["Government", "Private", "PSU", "Autonomous Body", "University", "Any", "Other"]
+            },
+            {
+              "id": "rule_1769966900656_to2on2htt",
+              "type": "INTERNSHIP",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "durationMonths": 6,
+              "durationDays": 0,
+              "instituteName": ["DDU", "AIMS"],
+              "requiresDocument": false
+            },
+            {
+              "id": "rule_1769966924566_a5ebsagaj",
+              "type": "CERTIFICATE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "certificateName": ["Java Certification", "C++"],
+              "issuingAuthority": ["IIT"],
+              "validityMonths": 3,
+              "requiresDocument": true,
+              "documentRequirementType": "DESIRABLE"
+            },
+            {
+              "id": "rule_1769966973351_o421p9zb3",
+              "type": "DIPLOMA",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "diplomaName": ["DCA"],
+              "issuingAuthority": ["IIT Delhi"],
+              "validityYears": 2,
+              "requiresDocument": false
+            },
+            {
+              "id": "rule_1769966983760_twc65o537",
+              "type": "PROFESSIONAL_REGISTRATION",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "registeredWith": ["Superame Court"],
+              "requiresDocument": false
+            },
+            {
+              "id": "rule_1769966987312_sbqoce5n9",
+              "type": "GATE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "passOutYear": "2010",
+              "subject": ["AI", "ML", "Data Science", "Computer Science"],
+              "validityYears": 2,
+              "requiresDocument": true,
+              "documentRequirementType": "ESSENTIAL"
+            },
+            {
+              "id": "rule_1769966991119_mmxrd17ur",
+              "type": "NET",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "passOutYear": "2017",
+              "subject": ["any"],
+              "validityYears": 2,
+              "requiresDocument": true,
+              "documentRequirementType": "ESSENTIAL"
+            },
+            {
+              "id": "rule_1769966994546_xqr558e49",
+              "type": "CONFERENCE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "minCount": 2,
+              "natureInputMode": "DROPDOWN",
+              "natureOptions": ["national", "internation"],
+              "requiresDocument": false
+            },
+            {
+              "id": "rule_1769966997817_ejyp4h8vr",
+              "type": "PUBLICATION",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "minCount": 2,
+              "natureInputMode": "DROPDOWN",
+              "natureOptions": ["national", "internatiol"],
+              "kindOfAuthorship": ["single"],
+              "requiresDocument": false
+            }
+          ]
+        },
+        {
+          "id": "rule_1769967242642_c3c9iasd4",
+          "condition": "AND",
+          "rules": [
+            {
+              "id": "rule_1769967245810_k2mlsp052",
+              "type": "QUALIFICATION",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "degreeLevel": "Graduation-Medical/Dental/Vet/AYUSH",
+              "degreeName": "MBBS",
+              "subjectSpecializations": [
+                { "subject": "General Medicine", "specialization": ["Child Specialist"], "mediumOfStudy": ["English"] },
+                { "subject": "General Surgery", "specialization": ["Surgery"], "mediumOfStudy": ["English"] }
+              ],
+              "universities": ["UGC Recognized University", "AICTE Approved Institution", "Deemed University", "IIT/NIT/IIIT", "Central University"],
+              "division": ""
+            },
+            {
+              "id": "rule_1769967306897_uxmk66pc8",
+              "type": "EXPERIENCE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "durationYears": 2,
+              "durationMonths": 0,
+              "experienceDetails": [{ "fieldOfExperience": "Medicine", "kindOfExperience": "Surgen", "organizationTypes": [] }],
+              "employmentTypes": ["Teaching Experience", "Research Experience", "Administrative Experience", "Industry Experience", "Clinical Experience", "Field Work Experience", "Other"],
+              "organizationTypes": ["Government", "Private", "PSU", "Autonomous Body", "University", "Any", "Other"]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "desirable": {
+    "enabled": true,
+    "criteria": {
+      "id": "root",
+      "condition": "OR",
+      "rules": [
+        {
+          "id": "rule_1769967334720_w58e3m7if",
+          "condition": "AND",
+          "rules": [
+            {
+              "id": "rule_1769967335858_ogxohme5g",
+              "type": "QUALIFICATION",
+              "requirementType": "DESIRABLE",
+              "notes": [],
+              "degreeLevel": "Graduation-Law",
+              "degreeName": "LLB",
+              "subjectSpecializations": [
+                { "subject": "Criminal Law", "specialization": ["Criminal Law"], "mediumOfStudy": ["English", "Hindi"] },
+                { "subject": "Corporate Law", "specialization": ["Adviser"], "mediumOfStudy": ["English"] }
+              ],
+              "universities": ["UGC Recognized University", "AICTE Approved Institution", "Deemed University", "IIT/NIT/IIIT", "Central University"],
+              "division": ""
+            },
+            {
+              "id": "rule_1769967378021_6qr6xnjld",
+              "type": "EXPERIENCE",
+              "requirementType": "DESIRABLE",
+              "notes": ["<p>note</p>"],
+              "durationYears": 5,
+              "durationMonths": 0,
+              "experienceDetails": [{ "fieldOfExperience": "Law", "kindOfExperience": "Senior Advisor", "organizationTypes": [] }],
+              "employmentTypes": ["Teaching Experience", "Research Experience", "Administrative Experience", "Industry Experience", "Clinical Experience", "Field Work Experience", "Other"],
+              "organizationTypes": ["Government", "Private", "PSU", "Autonomous Body", "University", "Any", "Other"]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+
+---
+
+## Section 5: Experience
+
+```json
+"experience": {
+  "essential": { "enabled": false, "criteria": null },
+  "desirable": { "enabled": false, "criteria": null },
+  "specialized": { "enabled": false, "criteria": null }
+}
+```
+
+---
+
+## Section 6: Post Description
+
+```json
+"postDescription": {
+  "enabled": true,
+  "selected": ["payScale", "age", "essentialQualification", "desirableQualification", "duty", "probation", "headQuarter", "otherDetails", "anyOtherConditions", "internalRemarks"],
+  "details": [
+    { "key": "PayScale", "value": "<p>fsdjkla</p>", "isVisible": true, "isLocked": true },
+    { "key": "Age", "value": "<p>fdljks</p>", "isVisible": true, "isLocked": true },
+    { "key": "EssentialQualification", "value": "<p>fjkldsa</p>", "isVisible": true, "isLocked": true },
+    { "key": "DesirableQualification", "value": "<p>fajksd</p>", "isVisible": true, "isLocked": true },
+    { "key": "Duty", "value": "<p>fsnd</p>", "isVisible": true, "isLocked": true },
+    { "key": "Probation", "value": "<p>fakjldsfaskld</p>", "isVisible": true, "isLocked": true },
+    { "key": "HeadQuarter", "value": "<p>fasdklj</p>", "isVisible": true, "isLocked": true },
+    { "key": "OtherDetails", "value": "<p>fkjasdl</p>", "isVisible": true, "isLocked": true },
+    { "key": "AnyOtherConditions", "value": "<p>jsfkdl</p>", "isVisible": true, "isLocked": true },
+    { "key": "InternalRemarks", "value": "<p>Internal Remarks</p>", "isVisible": true, "isLocked": true }
+  ]
+}
+```
+
+---
+
+## Section 7: Application Fee
+
+```json
+"applicationFee": {
+  "enabled": true,
+  "type": "both",
+  "categoryGenderWise": [
+    { "code": "GEN", "type": "male", "amount": 100 },
+    { "code": "GEN", "type": "female", "amount": 0 },
+    { "code": "GEN", "type": "transgender", "amount": 0 },
+    { "code": "OBC", "type": "male", "amount": 100 },
+    { "code": "OBC", "type": "female", "amount": 0 },
+    { "code": "OBC", "type": "transgender", "amount": 0 },
+    { "code": "SC", "type": "male", "amount": 100 },
+    { "code": "SC", "type": "female", "amount": 0 },
+    { "code": "SC", "type": "transgender", "amount": 0 },
+    { "code": "ST", "type": "male", "amount": 100 },
+    { "code": "ST", "type": "female", "amount": 0 },
+    { "code": "ST", "type": "transgender", "amount": 0 },
+    { "code": "EWS", "type": "male", "amount": 100 },
+    { "code": "EWS", "type": "female", "amount": 0 },
+    { "code": "EWS", "type": "transgender", "amount": 0 }
+  ],
+  "remarks": "<p>Fee is not refundable</p>"
+}
+```
+
+---
+
+## Section 8: Test Centers
+
+```json
+"testCenters": {
+  "enabled": true,
+  "centers": [
+    "Thiruvananthapuram", "Udaipur", "Srinagar", "Tirupati", "Aligarh",
+    "Dharwar", "Gangtok", "Imphal", "Jorhat", "Kohima", "Sambalpur",
+    "Agartala", "Shillong", "Itanagar"
+  ],
+  "allowPreference": true,
+  "maxPreferences": 2,
+  "remarks": "<p>fjksa</p>"
+}
+```
+
+---
+
+## Section 9: Miscellaneous
+
+```json
+"miscellaneous": {
+  "customTitle": "Other Requirements",
+  "questionsEnabled": true,
+  "questions": [
+    {
+      "id": "1769967517803_pziqk3x0u",
+      "requirementType": "ESSENTIAL",
+      "question": "Height",
+      "answerType": "FREE_TEXT",
+      "optionsList": [],
+      "acceptableAnswers": [],
+      "requiresDocument": false,
+      "notes": ["<p>note</p>"]
+    },
+    {
+      "id": "1769967543051_ubddzz1pr",
+      "requirementType": "ESSENTIAL",
+      "question": "Hobie",
+      "answerType": "DROPDOWN",
+      "optionsList": ["Dance", "singing"],
+      "acceptableAnswers": ["Dance", "singing"],
+      "requiresDocument": false,
+      "notes": ["<p>note</p>"]
+    }
+  ]
+}
+```

@@ -1,0 +1,65 @@
+mutation addEligibility {
+  updateVacancyEligibility(
+    vacancyEligibility : {
+      vacancyId : "vac_1769966299664_ej7xx1ugb"
+      formData : {
+        eligibility: {
+  gender: {
+    enabled: true,
+    values: ["male", "female", "transgender"]
+  },
+  category : {
+    enabled : true,
+    values: ["GEN", "OBC", "SC", "ST", "EWS"],
+    obcNclOnly: false
+  },
+  pwbd: {
+    enabled: true,
+    categories: {
+      Visual_Disability: ["Blindness", "Low Vision"],
+      Hearing_Disability: ["Hard of Hearing", "Deaf"],
+      Locomotor_Disability: [
+        "Both Legs affected but not arms",
+        "Both Arms affected",
+        "One Leg affected (Right or Left)",
+        "One Arm affected (Right or Left)",
+        "Both Legs and both Arms affected",
+        "One Leg and One Arm affected",
+        "Cerebral Palsy",
+        "Both Legs and One Arm affected",
+        "Leprosy Cured",
+        "Dwarfism",
+        "Acid Attack Victims",
+        "Spinal Deformity (without neurological/limb dysfunction)",
+        "Spinal Injury (without neurological/limb dysfunction)"
+      ],
+      Neurodevelopmental_Intellectual_Disabilities: [
+        "Autism Spectrum Disorder",
+        "Intellectual Disability",
+        "Specific Learning Disability",
+        "Mental Illness"
+      ],
+      Multiple_Disabilities: ["Combination of two or more of the above categories"]
+    }
+  },
+  language: {
+    enabled: true,
+    type: "Desirable",
+    values: [
+      "Hindi", "Bengali", "Marathi", "Telugu", "Tamil", "Gujarati", "Urdu",
+      "Kannada", "Odia", "Malayalam", "Punjabi", "Assamese", "Maithili",
+      "Bhili/Bhilodi", "Santali", "Kashmiri", "Nepali", "Gondi", "Sindhi",
+      "Dogri", "Konkani", "Kurukh/Oraon", "Khandeshi", "Tulu", "Meitei (Manipuri)",
+      "Bodo", "Khasi", "Ho", "Garo", "Mundari", "Tripuri", "Mizo", "Korku",
+      "Savara", "Koya", "Lushai", "Halabi", "Munda", "Nishi", "Koli", "Adi",
+      "Karbi/Mikir", "Ladakhi", "Pali", "Kisan", "Ao", "Thado", "Lotha", "Dimasa", "Phom"
+    ]
+  }
+}
+      }
+    }
+  ) {
+    vacancyId
+    vacancyNumber
+  }
+  } 

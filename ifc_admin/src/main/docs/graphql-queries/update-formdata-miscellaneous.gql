@@ -1,0 +1,40 @@
+mutation updateMisc {
+  updateVacancyMiscDetails(
+    vacancyMiscellaneous : {
+      vacancyId : "vac_1769966299664_ej7xx1ugc"
+      formData : {
+      	miscellaneous: {
+  customTitle: "Other Requirements",
+  questionsEnabled: true,
+  questions: [
+    {
+      questionId: "1769967517803_pziqk3x0u",
+      requirementType: "ESSENTIAL",
+      question: "Height",
+      answerType: "FREE_TEXT",
+      optionsList: [],
+      acceptableAnswers: [],
+      requiresDocument: false,
+      notes: ["<p>note</p>"]
+    },
+    {
+      questionId: "1769967543051_ubddzz1pr",
+      requirementType: "ESSENTIAL",
+      question: "Hobie",
+      answerType: "DROPDOWN",
+      optionsList: ["Dance", "singing"],
+      acceptableAnswers: ["Dance", "singing"],
+      requiresDocument: false,
+      notes: ["<p>note</p>"]
+    }
+  ]
+}
+      
+      }
+    }
+  ) {
+   
+    vacancyId
+    vacancyNumber
+  }
+}

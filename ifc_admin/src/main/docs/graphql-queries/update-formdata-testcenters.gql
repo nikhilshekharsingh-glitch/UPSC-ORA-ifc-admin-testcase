@@ -1,0 +1,25 @@
+mutation updateTestCenters {
+  updateVacancyTestCenters(
+    vacancyTestCenters : {
+      vacancyId : "vac_1769966299664_ej7xx1ugc"
+      formData : {
+        testCenters: {
+  enabled: true,
+  centers: [
+    "Thiruvananthapuram", "Udaipur", "Srinagar", "Tirupati", "Aligarh",
+    "Dharwar", "Gangtok", "Imphal", "Jorhat", "Kohima", "Sambalpur",
+    "Agartala", "Shillong", "Itanagar"
+  ],
+  allowPreference: true,
+  maxPreferences: 2,
+  remarks: "<p>fjksa</p>"
+}
+      
+      }
+    }
+  ) {
+   
+    vacancyId
+    vacancyNumber
+  }
+}

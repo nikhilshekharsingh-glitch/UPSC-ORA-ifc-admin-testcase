@@ -1,0 +1,7 @@
+query getAll {
+  allVacancies {
+    vacancyId
+    vacancyNumber
+  }
+ 		   
+  }

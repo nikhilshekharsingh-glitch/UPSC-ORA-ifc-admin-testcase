@@ -1,0 +1,58 @@
+query {
+  getVacanciesDeployedInStagingNotProd {
+    id
+    vacancyId
+    vacancyNumber
+    ministry
+    department
+    organization
+    postName
+    noOfPosts
+    fileNo
+    advertisementId
+    advertisementNo
+    detailsFilled
+    deployedInStaging
+    deployedInProd
+    openingDate
+    closingDate
+    ageCalculationDate
+    experienceCalculationDate
+    printingDate
+    createdAt
+    lastEditedAt
+  }
+}
+
+
+==========================
+
+    mutation addVacancy($newVacancy: VacancyInput!) {
+        addVacancyFull(newVacancy: $newVacancy) {
+          vacancyId
+          vacancyNumber
+        }
+      }
+
+==========================
+
+mutation {
+  markVacancyDeployedInProd(vacancyId: "vac_1776594386388_1fur0pxlu", vacancyNum: "76543234567") {
+    vacancyId
+    vacancyNumber
+    deployedInProd
+    deployedInStaging
+    lastEditedAt
+  }
+}
+
+====================================
+mutation {
+  markVacancyDeployedInStaging(vacancyId: "vac_1776594386388_1fur0pxlu", vacancyNum: "76543234567") {
+    vacancyId
+    vacancyNumber
+    deployedInProd
+    deployedInStaging
+    lastEditedAt
+  }
+}

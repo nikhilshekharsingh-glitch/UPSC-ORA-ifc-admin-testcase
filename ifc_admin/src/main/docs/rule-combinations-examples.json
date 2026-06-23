@@ -1,0 +1,988 @@
+{
+    "_meta": {
+        "description": "Three different rule combination examples for essential/desirable qualifications",
+        "version": "1.0",
+        "scenarios": [
+            "Scenario 1: Multiple groups with OR conditions containing all rule types",
+            "Scenario 2: Direct root-level rules without groups",
+            "Scenario 3: Mixed - combination of groups and direct rules"
+        ]
+    },
+    "scenario_1_multiple_groups_with_or": {
+        "description": "Multiple AND groups at root level with OR condition, each group contains different rule types",
+        "education": {
+            "essential": {
+                "enabled": true,
+                "criteria": {
+                    "id": "root",
+                    "condition": "OR",
+                    "rules": [
+                        {
+                            "id": "group_1_tech_path",
+                            "condition": "AND",
+                            "rules": [
+                                {
+                                    "id": "rule_qual_1",
+                                    "type": "QUALIFICATION",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>BTech in Computer Science or related field</p>"
+                                    ],
+                                    "degreeLevel": "Graduation-BE/BTech/AMIE/BSc (Engg)",
+                                    "degreeName": "Bachelor of Technology (BTech)",
+                                    "subjectSpecializations": [
+                                        {
+                                            "subject": "Computer Science & Engineering",
+                                            "specialization": [
+                                                "AI",
+                                                "ML",
+                                                "Data Science",
+                                                "Cybersecurity"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English",
+                                                "Hindi"
+                                            ]
+                                        },
+                                        {
+                                            "subject": "Information Technology",
+                                            "specialization": [
+                                                "Software Engineering",
+                                                "Cloud Computing"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English"
+                                            ]
+                                        }
+                                    ],
+                                    "universities": [
+                                        "UGC Recognized University",
+                                        "AICTE Approved Institution",
+                                        "IIT/NIT/IIIT",
+                                        "Central University"
+                                    ],
+                                    "division": "First Division"
+                                },
+                                {
+                                    "id": "rule_exp_1",
+                                    "type": "EXPERIENCE",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Minimum 3 years of software development experience</p>"
+                                    ],
+                                    "durationYears": 3,
+                                    "durationMonths": 0,
+                                    "experienceDetails": [
+                                        {
+                                            "fieldOfExperience": "Computer Science",
+                                            "kindOfExperience": "Software Developer",
+                                            "organizationTypes": []
+                                        }
+                                    ],
+                                    "employmentTypes": [
+                                        "Industry Experience",
+                                        "Research Experience"
+                                    ],
+                                    "organizationTypes": [
+                                        "Government",
+                                        "Private",
+                                        "PSU",
+                                        "Any"
+                                    ]
+                                },
+                                {
+                                    "id": "rule_cert_1",
+                                    "type": "CERTIFICATE",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Cloud certification from recognized provider</p>"
+                                    ],
+                                    "certificateName": [
+                                        "AWS Certified Solutions Architect",
+                                        "Azure Administrator",
+                                        "Google Cloud Professional"
+                                    ],
+                                    "issuingAuthority": [
+                                        "AWS",
+                                        "Microsoft",
+                                        "Google"
+                                    ],
+                                    "validityYears": 3,
+                                    "validityMonths": 0,
+                                    "requiresDocument": true,
+                                    "documentRequirementType": "ESSENTIAL"
+                                },
+                                {
+                                    "id": "rule_gate_1",
+                                    "type": "GATE",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Valid GATE score in Computer Science</p>"
+                                    ],
+                                    "subject": [
+                                        "Computer Science",
+                                        "Information Technology"
+                                    ],
+                                    "passOutYear": "2020",
+                                    "validityYears": 3,
+                                    "requiresDocument": true,
+                                    "documentRequirementType": "ESSENTIAL"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "group_2_medical_path",
+                            "condition": "AND",
+                            "rules": [
+                                {
+                                    "id": "rule_qual_2",
+                                    "type": "QUALIFICATION",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>MBBS degree from recognized medical college</p>"
+                                    ],
+                                    "degreeLevel": "Graduation-Medical/Dental/Vet/AYUSH",
+                                    "degreeName": "MBBS",
+                                    "subjectSpecializations": [
+                                        {
+                                            "subject": "General Medicine",
+                                            "specialization": [
+                                                "Internal Medicine",
+                                                "Cardiology"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English"
+                                            ]
+                                        },
+                                        {
+                                            "subject": "General Surgery",
+                                            "specialization": [
+                                                "General Surgery",
+                                                "Orthopedics"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English"
+                                            ]
+                                        }
+                                    ],
+                                    "universities": [
+                                        "UGC Recognized University",
+                                        "Medical Council of India Recognized",
+                                        "Central University"
+                                    ],
+                                    "division": ""
+                                },
+                                {
+                                    "id": "rule_exp_2",
+                                    "type": "EXPERIENCE",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>2 years clinical experience in hospital</p>"
+                                    ],
+                                    "durationYears": 2,
+                                    "durationMonths": 0,
+                                    "experienceDetails": [
+                                        {
+                                            "fieldOfExperience": "Medicine",
+                                            "kindOfExperience": "Medical Officer",
+                                            "organizationTypes": []
+                                        }
+                                    ],
+                                    "employmentTypes": [
+                                        "Clinical Experience"
+                                    ],
+                                    "organizationTypes": [
+                                        "Government",
+                                        "Private",
+                                        "Any"
+                                    ]
+                                },
+                                {
+                                    "id": "rule_intern_1",
+                                    "type": "INTERNSHIP",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Completed medical internship</p>"
+                                    ],
+                                    "durationYears": 1,
+                                    "durationMonths": 0,
+                                    "durationDays": 0,
+                                    "instituteName": [
+                                        "AIIMS",
+                                        "Government Medical College",
+                                        "Recognized Hospital"
+                                    ],
+                                    "requiresDocument": true,
+                                    "documentRequirementType": "ESSENTIAL"
+                                },
+                                {
+                                    "id": "rule_prof_reg_1",
+                                    "type": "PROFESSIONAL_REGISTRATION",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Valid registration with Medical Council</p>"
+                                    ],
+                                    "registeredWith": [
+                                        "Medical Council of India",
+                                        "State Medical Council"
+                                    ],
+                                    "requiresDocument": true,
+                                    "documentRequirementType": "ESSENTIAL"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "group_3_research_path",
+                            "condition": "AND",
+                            "rules": [
+                                {
+                                    "id": "rule_qual_3",
+                                    "type": "QUALIFICATION",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>PhD in relevant field</p>"
+                                    ],
+                                    "degreeLevel": "Doctorate-PhD",
+                                    "degreeName": "Doctor of Philosophy (PhD)",
+                                    "subjectSpecializations": [
+                                        {
+                                            "subject": "Physics",
+                                            "specialization": [
+                                                "Quantum Physics",
+                                                "Astrophysics"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English"
+                                            ]
+                                        }
+                                    ],
+                                    "universities": [
+                                        "UGC Recognized University",
+                                        "IIT/NIT/IIIT",
+                                        "Central University"
+                                    ],
+                                    "division": ""
+                                },
+                                {
+                                    "id": "rule_net_1",
+                                    "type": "NET",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>NET qualified in Physics</p>"
+                                    ],
+                                    "subject": [
+                                        "Physics"
+                                    ],
+                                    "passOutYear": "2018",
+                                    "validityYears": 5,
+                                    "requiresDocument": true,
+                                    "documentRequirementType": "ESSENTIAL"
+                                },
+                                {
+                                    "id": "rule_pub_1",
+                                    "type": "PUBLICATION",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Minimum 5 research publications</p>"
+                                    ],
+                                    "minCount": 5,
+                                    "natureInputMode": "DROPDOWN",
+                                    "natureOptions": [
+                                        "International Journal",
+                                        "National Journal",
+                                        "Conference Proceedings"
+                                    ],
+                                    "kindOfAuthorship": [
+                                        "First Author",
+                                        "Co-Author"
+                                    ],
+                                    "requiresDocument": true,
+                                    "documentRequirementType": "DESIRABLE"
+                                },
+                                {
+                                    "id": "rule_conf_1",
+                                    "type": "CONFERENCE",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Presented papers in conferences</p>"
+                                    ],
+                                    "minCount": 3,
+                                    "natureInputMode": "DROPDOWN",
+                                    "natureOptions": [
+                                        "International",
+                                        "National"
+                                    ],
+                                    "requiresDocument": false
+                                },
+                                {
+                                    "id": "rule_diploma_1",
+                                    "type": "DIPLOMA",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Advanced research methodology diploma</p>"
+                                    ],
+                                    "diplomaName": [
+                                        "Research Methodology",
+                                        "Statistical Analysis"
+                                    ],
+                                    "issuingAuthority": [
+                                        "UGC",
+                                        "ICSSR"
+                                    ],
+                                    "validityYears": 5,
+                                    "validityMonths": 0,
+                                    "requiresDocument": false
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            "desirable": {
+                "enabled": true,
+                "criteria": {
+                    "id": "root",
+                    "condition": "OR",
+                    "rules": [
+                        {
+                            "id": "group_des_1",
+                            "condition": "AND",
+                            "rules": [
+                                {
+                                    "id": "rule_qual_des_1",
+                                    "type": "QUALIFICATION",
+                                    "requirementType": "DESIRABLE",
+                                    "notes": [
+                                        "<p>Master's degree in relevant field</p>"
+                                    ],
+                                    "degreeLevel": "Post Graduation-MTech/ME/MSc (Engg)",
+                                    "degreeName": "Master of Technology (MTech)",
+                                    "subjectSpecializations": [
+                                        {
+                                            "subject": "Computer Science & Engineering",
+                                            "specialization": [
+                                                "Machine Learning",
+                                                "Artificial Intelligence"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English"
+                                            ]
+                                        }
+                                    ],
+                                    "universities": [
+                                        "UGC Recognized University",
+                                        "IIT/NIT/IIIT"
+                                    ],
+                                    "division": ""
+                                },
+                                {
+                                    "id": "rule_exp_des_1",
+                                    "type": "EXPERIENCE",
+                                    "requirementType": "DESIRABLE",
+                                    "notes": [
+                                        "<p>Additional 2 years in leadership role</p>"
+                                    ],
+                                    "durationYears": 2,
+                                    "durationMonths": 0,
+                                    "experienceDetails": [
+                                        {
+                                            "fieldOfExperience": "Computer Science",
+                                            "kindOfExperience": "Team Lead",
+                                            "organizationTypes": []
+                                        }
+                                    ],
+                                    "employmentTypes": [
+                                        "Industry Experience"
+                                    ],
+                                    "organizationTypes": [
+                                        "Private",
+                                        "PSU"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "scenario_2_direct_root_level_rules": {
+        "description": "All rules directly at root level without any grouping, connected with OR condition",
+        "education": {
+            "essential": {
+                "enabled": true,
+                "criteria": {
+                    "id": "root",
+                    "condition": "OR",
+                    "rules" : [
+                     { "rules": [
+                        {
+                            "id": "rule_qual_direct_1",
+                            "type": "QUALIFICATION",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>Bachelor's degree in Engineering</p>"
+                            ],
+                            "degreeLevel": "Graduation-BE/BTech/AMIE/BSc (Engg)",
+                            "degreeName": "Bachelor of Engineering (BE)",
+                            "subjectSpecializations": [
+                                {
+                                    "subject": "Mechanical Engineering",
+                                    "specialization": [
+                                        "Thermal Engineering",
+                                        "Manufacturing"
+                                    ],
+                                    "mediumOfStudy": [
+                                        "English",
+                                        "Hindi"
+                                    ]
+                                }
+                            ],
+                            "universities": [
+                                "UGC Recognized University",
+                                "AICTE Approved Institution"
+                            ],
+                            "division": "Second Division"
+                        },
+                        {
+                            "id": "rule_exp_direct_1",
+                            "type": "EXPERIENCE",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>5 years relevant work experience</p>"
+                            ],
+                            "durationYears": 5,
+                            "durationMonths": 0,
+                            "experienceDetails": [
+                                {
+                                    "fieldOfExperience": "Engineering",
+                                    "kindOfExperience": "Design Engineer",
+                                    "organizationTypes": []
+                                }
+                            ],
+                            "employmentTypes": [
+                                "Industry Experience",
+                                "Government Experience"
+                            ],
+                            "organizationTypes": [
+                                "Government",
+                                "Private",
+                                "PSU",
+                                "Any"
+                            ]
+                        },
+                        {
+                            "id": "rule_cert_direct_1",
+                            "type": "CERTIFICATE",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>Professional certification in project management</p>"
+                            ],
+                            "certificateName": [
+                                "PMP",
+                                "PRINCE2",
+                                "Agile Certified Practitioner"
+                            ],
+                            "issuingAuthority": [
+                                "PMI",
+                                "AXELOS",
+                                "Scrum Alliance"
+                            ],
+                            "validityYears": 3,
+                            "validityMonths": 0,
+                            "requiresDocument": true,
+                            "documentRequirementType": "DESIRABLE"
+                        },
+                        {
+                            "id": "rule_diploma_direct_1",
+                            "type": "DIPLOMA",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>Diploma in Quality Management</p>"
+                            ],
+                            "diplomaName": [
+                                "Six Sigma Green Belt",
+                                "ISO 9001 Lead Auditor"
+                            ],
+                            "issuingAuthority": [
+                                "ASQ",
+                                "BSI"
+                            ],
+                            "validityYears": 5,
+                            "validityMonths": 0,
+                            "requiresDocument": false
+                        },
+                        {
+                            "id": "rule_prof_reg_direct_1",
+                            "type": "PROFESSIONAL_REGISTRATION",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>Chartered Engineer registration</p>"
+                            ],
+                            "registeredWith": [
+                                "Institution of Engineers India"
+                            ],
+                            "requiresDocument": true,
+                            "documentRequirementType": "ESSENTIAL"
+                        },
+                        {
+                            "id": "rule_intern_direct_1",
+                            "type": "INTERNSHIP",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>Industrial training in manufacturing</p>"
+                            ],
+                            "durationYears": 0,
+                            "durationMonths": 6,
+                            "durationDays": 0,
+                            "instituteName": [
+                                "BHEL",
+                                "HAL",
+                                "Any PSU"
+                            ],
+                            "requiresDocument": false
+                        },
+                        {
+                            "id": "rule_gate_direct_1",
+                            "type": "GATE",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>GATE score in Mechanical Engineering</p>"
+                            ],
+                            "subject": [
+                                "Mechanical Engineering"
+                            ],
+                            "passOutYear": "2021",
+                            "validityYears": 3,
+                            "requiresDocument": true,
+                            "documentRequirementType": "ESSENTIAL"
+                        },
+                        {
+                            "id": "rule_pub_direct_1",
+                            "type": "PUBLICATION",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>Technical publications in journals</p>"
+                            ],
+                            "minCount": 2,
+                            "natureInputMode": "DROPDOWN",
+                            "natureOptions": [
+                                "National",
+                                "International"
+                            ],
+                            "kindOfAuthorship": [
+                                "Single Author",
+                                "First Author"
+                            ],
+                            "requiresDocument": false
+                        },
+                        {
+                            "id": "rule_conf_direct_1",
+                            "type": "CONFERENCE",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>Conference participation</p>"
+                            ],
+                            "minCount": 1,
+                            "natureInputMode": "FREETEXT",
+                            "requiresDocument": false
+                        }
+                    ]}
+                ]
+                }
+            },
+            "desirable": {
+                "enabled": true,
+                "criteria": {
+                    "id": "root",
+                    "condition": "OR",
+                    "rules": [
+                        {
+                            "id": "rule_qual_des_direct_1",
+                            "type": "QUALIFICATION",
+                            "requirementType": "DESIRABLE",
+                            "notes": [
+                                "<p>MBA or equivalent</p>"
+                            ],
+                            "degreeLevel": "Post Graduation-MBA/PGDM",
+                            "degreeName": "Master of Business Administration (MBA)",
+                            "subjectSpecializations": [
+                                {
+                                    "subject": "Operations Management",
+                                    "specialization": [
+                                        "Supply Chain",
+                                        "Production Management"
+                                    ],
+                                    "mediumOfStudy": [
+                                        "English"
+                                    ]
+                                }
+                            ],
+                            "universities": [
+                                "UGC Recognized University",
+                                "AICTE Approved Institution"
+                            ],
+                            "division": ""
+                        },
+                        {
+                            "id": "rule_cert_des_direct_1",
+                            "type": "CERTIFICATE",
+                            "requirementType": "DESIRABLE",
+                            "notes": [
+                                "<p>Advanced Excel or data analytics certification</p>"
+                            ],
+                            "certificateName": [
+                                "Advanced Excel",
+                                "Tableau Certified",
+                                "Power BI"
+                            ],
+                            "issuingAuthority": [
+                                "Microsoft",
+                                "Tableau",
+                                "Any recognized institute"
+                            ],
+                            "validityYears": 2,
+                            "validityMonths": 0,
+                            "requiresDocument": false
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "scenario_3_mixed_groups_and_direct": {
+        "description": "Combination of both grouped rules (AND) and direct individual rules at root level with OR",
+        "education": {
+            "essential": {
+                "enabled": true,
+                "criteria": {
+                    "id": "root",
+                    "condition": "OR",
+                    "rules": [
+                        {
+                            "id": "group_mixed_1",
+                            "condition": "AND",
+                            "rules": [
+                                {
+                                    "id": "rule_qual_mixed_1",
+                                    "type": "QUALIFICATION",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>LLB from recognized university</p>"
+                                    ],
+                                    "degreeLevel": "Graduation-Law",
+                                    "degreeName": "Bachelor of Laws (LLB)",
+                                    "subjectSpecializations": [
+                                        {
+                                            "subject": "Criminal Law",
+                                            "specialization": [
+                                                "Criminal Procedure",
+                                                "Evidence Law"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English",
+                                                "Hindi"
+                                            ]
+                                        },
+                                        {
+                                            "subject": "Corporate Law",
+                                            "specialization": [
+                                                "Company Law",
+                                                "Securities Law"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English"
+                                            ]
+                                        }
+                                    ],
+                                    "universities": [
+                                        "UGC Recognized University",
+                                        "Bar Council of India Recognized",
+                                        "National Law University"
+                                    ],
+                                    "division": ""
+                                },
+                                {
+                                    "id": "rule_exp_mixed_1",
+                                    "type": "EXPERIENCE",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>3 years legal practice</p>"
+                                    ],
+                                    "durationYears": 3,
+                                    "durationMonths": 0,
+                                    "experienceDetails": [
+                                        {
+                                            "fieldOfExperience": "Law",
+                                            "kindOfExperience": "Advocate",
+                                            "organizationTypes": []
+                                        }
+                                    ],
+                                    "employmentTypes": [
+                                        "Legal Practice",
+                                        "Other"
+                                    ],
+                                    "organizationTypes": [
+                                        "Any"
+                                    ]
+                                },
+                                {
+                                    "id": "rule_prof_reg_mixed_1",
+                                    "type": "PROFESSIONAL_REGISTRATION",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Enrolled with Bar Council</p>"
+                                    ],
+                                    "registeredWith": [
+                                        "Bar Council of India",
+                                        "State Bar Council"
+                                    ],
+                                    "requiresDocument": true,
+                                    "documentRequirementType": "ESSENTIAL"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "rule_qual_mixed_direct_1",
+                            "type": "QUALIFICATION",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>CA qualification as alternative path</p>"
+                            ],
+                            "degreeLevel": "Professional-CA/CS/ICWA",
+                            "degreeName": "Chartered Accountant (CA)",
+                            "subjectSpecializations": [
+                                {
+                                    "subject": "Accounting & Taxation",
+                                    "specialization": [
+                                        "Direct Tax",
+                                        "Indirect Tax",
+                                        "Auditing"
+                                    ],
+                                    "mediumOfStudy": [
+                                        "English"
+                                    ]
+                                }
+                            ],
+                            "universities": [
+                                "ICAI"
+                            ],
+                            "division": ""
+                        },
+                        {
+                            "id": "rule_exp_mixed_direct_1",
+                            "type": "EXPERIENCE",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>5 years audit experience for CA path</p>"
+                            ],
+                            "durationYears": 5,
+                            "durationMonths": 0,
+                            "experienceDetails": [
+                                {
+                                    "fieldOfExperience": "Accounting",
+                                    "kindOfExperience": "Auditor",
+                                    "organizationTypes": []
+                                }
+                            ],
+                            "employmentTypes": [
+                                "Industry Experience",
+                                "Professional Practice"
+                            ],
+                            "organizationTypes": [
+                                "Government",
+                                "Private",
+                                "PSU",
+                                "Any"
+                            ]
+                        },
+                        {
+                            "id": "group_mixed_2",
+                            "condition": "AND",
+                            "rules": [
+                                {
+                                    "id": "rule_qual_mixed_2",
+                                    "type": "QUALIFICATION",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>BCA or BSc Computer Science</p>"
+                                    ],
+                                    "degreeLevel": "Graduation-BCA/BSc (CS/IT)",
+                                    "degreeName": "Bachelor of Computer Applications (BCA)",
+                                    "subjectSpecializations": [
+                                        {
+                                            "subject": "Computer Applications",
+                                            "specialization": [
+                                                "Programming",
+                                                "Database Management"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English"
+                                            ]
+                                        }
+                                    ],
+                                    "universities": [
+                                        "UGC Recognized University"
+                                    ],
+                                    "division": ""
+                                },
+                                {
+                                    "id": "rule_cert_mixed_2",
+                                    "type": "CERTIFICATE",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Programming certification</p>"
+                                    ],
+                                    "certificateName": [
+                                        "Oracle Certified Java Programmer",
+                                        "Microsoft Certified Developer"
+                                    ],
+                                    "issuingAuthority": [
+                                        "Oracle",
+                                        "Microsoft"
+                                    ],
+                                    "validityYears": 3,
+                                    "validityMonths": 0,
+                                    "requiresDocument": true,
+                                    "documentRequirementType": "ESSENTIAL"
+                                },
+                                {
+                                    "id": "rule_intern_mixed_2",
+                                    "type": "INTERNSHIP",
+                                    "requirementType": "ESSENTIAL",
+                                    "notes": [
+                                        "<p>Software development internship</p>"
+                                    ],
+                                    "durationYears": 0,
+                                    "durationMonths": 6,
+                                    "durationDays": 0,
+                                    "instituteName": [
+                                        "TCS",
+                                        "Infosys",
+                                        "Wipro",
+                                        "Any IT Company"
+                                    ],
+                                    "requiresDocument": false
+                                }
+                            ]
+                        },
+                        {
+                            "id": "rule_diploma_mixed_direct_1",
+                            "type": "DIPLOMA",
+                            "requirementType": "ESSENTIAL",
+                            "notes": [
+                                "<p>Polytechnic diploma as standalone option</p>"
+                            ],
+                            "diplomaName": [
+                                "Diploma in Computer Engineering",
+                                "Diploma in IT"
+                            ],
+                            "issuingAuthority": [
+                                "State Board of Technical Education",
+                                "AICTE"
+                            ],
+                            "validityYears": 0,
+                            "validityMonths": 0,
+                            "requiresDocument": false
+                        }
+                    ]
+                }
+            },
+            "desirable": {
+                "enabled": true,
+                "criteria": {
+                    "id": "root",
+                    "condition": "OR",
+                    "rules": [
+                        {
+                            "id": "group_des_mixed_1",
+                            "condition": "AND",
+                            "rules": [
+                                {
+                                    "id": "rule_qual_des_mixed_1",
+                                    "type": "QUALIFICATION",
+                                    "requirementType": "DESIRABLE",
+                                    "notes": [
+                                        "<p>LLM for legal officers</p>"
+                                    ],
+                                    "degreeLevel": "Post Graduation-LLM",
+                                    "degreeName": "Master of Laws (LLM)",
+                                    "subjectSpecializations": [
+                                        {
+                                            "subject": "Constitutional Law",
+                                            "specialization": [
+                                                "Public Law"
+                                            ],
+                                            "mediumOfStudy": [
+                                                "English"
+                                            ]
+                                        }
+                                    ],
+                                    "universities": [
+                                        "UGC Recognized University",
+                                        "National Law University"
+                                    ],
+                                    "division": ""
+                                },
+                                {
+                                    "id": "rule_pub_des_mixed_1",
+                                    "type": "PUBLICATION",
+                                    "requirementType": "DESIRABLE",
+                                    "notes": [
+                                        "<p>Legal publications</p>"
+                                    ],
+                                    "minCount": 1,
+                                    "natureInputMode": "DROPDOWN",
+                                    "natureOptions": [
+                                        "Law Journal",
+                                        "Legal Magazine"
+                                    ],
+                                    "kindOfAuthorship": [
+                                        "Single Author",
+                                        "Co-Author"
+                                    ],
+                                    "requiresDocument": false
+                                }
+                            ]
+                        },
+                        {
+                            "id": "rule_conf_des_mixed_direct_1",
+                            "type": "CONFERENCE",
+                            "requirementType": "DESIRABLE",
+                            "notes": [
+                                "<p>Participation in legal seminars</p>"
+                            ],
+                            "minCount": 2,
+                            "natureInputMode": "DROPDOWN",
+                            "natureOptions": [
+                                "National",
+                                "State Level"
+                            ],
+                            "requiresDocument": false
+                        },
+                        {
+                            "id": "rule_cert_des_mixed_direct_1",
+                            "type": "CERTIFICATE",
+                            "requirementType": "DESIRABLE",
+                            "notes": [
+                                "<p>Specialized legal training</p>"
+                            ],
+                            "certificateName": [
+                                "Cyber Law Certificate",
+                                "IPR Certificate"
+                            ],
+                            "issuingAuthority": [
+                                "NALSAR",
+                                "NLSIU",
+                                "Any recognized law school"
+                            ],
+                            "validityYears": 5,
+                            "validityMonths": 0,
+                            "requiresDocument": false
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

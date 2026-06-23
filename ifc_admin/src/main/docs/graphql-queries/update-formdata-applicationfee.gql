@@ -1,0 +1,27 @@
+mutation updateFee {
+  updateVacancyApplicationFee(
+    vacancyApplicationFee : {
+      vacancyId : "vac_1769966299664_ej7xx1ugc"
+      formData : {
+       	applicationFee: {
+  enabled: true,
+  type: "both",
+  categoryGenderWise: [
+    { code: "GEN", type: "male", amount: 100 },
+    { code: "GEN", type: "female", amount: 0 },
+    { code: "GEN", type: "transgender", amount: 0 },
+    { code: "OBC", type: "male", amount: 100 },
+    { code: "OBC", type: "female", amount: 0 },
+    { code: "OBC", type: "transgender", amount: 0 },
+    { code: "SC", type: "male", amount: 100 },
+    { code: "SC", type: "female", amount: 0 },
+    { code: "SC", type: "transgender", amount: 0 },
+    { code: "ST", type: "male", amount: 100 },
+    { code: "ST", type: "female", amount: 0 },
+    { code: "ST", type: "transgender", amount: 0 },
+    { code: "EWS", type: "male", amount: 100 },
+    { code: "EWS", type: "female", amount: 0 },
+    { code: "EWS", type: "transgender", amount: 0 }
+  ],
+  remarks: "<p>Fee is not refundable</p>"
+}

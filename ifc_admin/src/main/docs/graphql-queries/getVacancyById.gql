@@ -1,0 +1,6 @@
+query getVacancy {
+  vacancy(vacancyId : "vac_1769966299664_ej7xx1ugb") {
+    vacancyId
+    vacancyNumber
+  }
+}

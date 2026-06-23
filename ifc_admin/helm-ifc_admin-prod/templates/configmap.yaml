@@ -1,0 +1,49 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ifcadmin-config
+data:
+  application.properties: |
+    # Server Configuration
+    quarkus.http.port=8080
+    quarkus.http.host=0.0.0.0
+    quarkus.http.root-path=/ora/ifc_admin
+
+    # CORS Configuration
+    quarkus.http.cors.origins=*
+    quarkus.http.cors.methods=GET,POST,OPTIONS
+    quarkus.http.cors.headers=accept,authorization,content-type,x-requested-with
+    quarkus.http.cors.exposed-headers=location,info
+
+    # Logging Configuration
+    quarkus.log.level=INFO
+    # quarkus.log.level=DEBUG
+    # quarkus.log.category."io.smallrye.graphql".level=TRACE
+    # quarkus.log.category."org.eclipse.microprofile.graphql".level=TRACE
+    # quarkus.log.category."in.nic.upscora.graphql.ministry".level=DEBUG
+    # quarkus.log.category."io.quarkus".level=INFO
+
+    # SmallRye GraphQL UI
+    # quarkus.smallrye-graphql.ui.enable=true
+    quarkus.smallrye-graphql.ui.always-include=true
+    # quarkus.smallrye-metrics.micrometer.compatibility=true
+
+    # Caching details
+    quarkus.cache.caffeine.metrics-enabled=true
+    quarkus.cache.type=caffeine
+    # quarkus.cache.caffeine.initial-capacity=10
+    # quarkus.cache.caffeine."ministries".initial-capacity=10
+    # quarkus.cache.caffeine."ministries".maximum-size=200
+    # quarkus.cache.caffeine."ministries".expire-after-write=84000S
+
+    quarkus.mongodb.metrics.enabled=true
+    quarkus.mongodb.connection-string=mongodb://canaryadmin:CanaryAdmin123@mongo-router.mongo-cluster.svc.cluster.local:27017/UPSCAPPLICANTS?authSource=admin
+    quarkus.mongodb.database=UPSCAPPLICANTS
+
+    # quarkus.mongodb.connection-string=mongodb://192.168.122.136:27017
+    # quarkus.mongodb.database=ora_test
+    quarkus.mongodb.credentials.username=canaryadmin
+    quarkus.mongodb.credentials.password=CanaryAdmin123
+    quarkus.mongodb.credentials.auth-source=admin
+
+    quarkus.log.category."io.quarkus.cache".level=DEBUG

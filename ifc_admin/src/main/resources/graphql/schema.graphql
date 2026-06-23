@@ -1,0 +1,349 @@
+type AgeDetails {
+  categoryWise: CategoryAgeLimits
+  combinationRules: AgeRules
+  enabled: Boolean!
+  maxAge: Int
+  minAge: Int
+  relaxations: AgeRelaxations
+}
+
+type AgeLimits {
+  code: String
+  max: Int
+}
+
+type AgeRelaxationCombinationRules {
+  condition: String
+  id: String
+  rules: [AgeRelaxationRule]
+  ruleId: String
+  singlerules: [AgeRelaxationRule]
+  grouprules: [AgeRelaxationCombinationRules]
+}
+
+type AgeRelaxationCriteria {
+  mode: String
+  years: Int
+}
+
+type AgeRelaxationRule {
+  id: String
+  notes: [String]
+  relaxationMonths: Int
+  relaxationYears: Int
+  type: String
+  typeId: String
+  typeName: String
+}
+
+type AgeRelaxations {
+  enabled: Boolean!
+  exServiceman: AgeRelaxationCriteria
+  governmentEmployee: AgeRelaxationCriteria
+  pwbd: AgeRelaxationCriteria
+  types: [String]
+}
+
+type AgeRules {
+  enabled: Boolean!
+  rules: AgeRelaxationCombinationRules
+  grouprules: AgeRelaxationCombinationRules
+  singlerules: [AgeRelaxationRule]
+}
+
+type ApplicationFees {
+  categoryGenderWise: [CategoryGenderFees]
+  enabled: Boolean!
+  remarks: String
+  type: String
+}
+
+type CategoryAgeLimits {
+  enabled: Boolean!
+  limits: [AgeLimits]
+}
+
+type CategoryEligibility {
+  enabled: Boolean!
+  obcNclOnly: Boolean!
+  values: String
+  obcStateSpecific: Boolean!
+  obcState: String
+}
+
+type CategoryGenderFees {
+  amount: Int
+  code: String
+  type: String
+}
+
+type CategoryReservation {
+  enabled: Boolean!
+  genderWiseSplit: Boolean!
+  posts: [ReservedPosts]
+  total: Int
+}
+
+type DesirableEducation {
+  criteria: EducationExperienceCriteria
+  enabled: Boolean!
+}
+
+type DesirableExperience {
+  criteria: EducationExperienceCriteria
+  enabled: Boolean!
+}
+
+type EducationDetails {
+  desirable: DesirableEducation
+  essential: EssentialEducation
+}
+
+type EducationExperienceCriteria {
+  condition: String
+  id: String
+}
+
+type EligibilityDetails {
+  category: CategoryEligibility
+  gender: GenderEligibility
+  language: LanguageEligibility
+  pwbd: PersonsWithDisabilityEligibility
+  stateSpecific: Boolean!
+  state: String
+  alcApplicable: Boolean!
+}
+
+type EssentialEducation {
+  criteria: EducationExperienceCriteria
+  enabled: Boolean!
+}
+
+type EssentialExperience {
+  criteria: EducationExperienceCriteria
+  enabled: Boolean!
+}
+
+type ExperienceDetails {
+  desirable: DesirableExperience
+  essential: EssentialExperience
+  specialized: SpecializedExperience
+  rulesEnabled: Boolean!
+  questions: [ExperienceQuestion]
+  categoryRelaxation: ExperienceCategoryRelaxation
+  additional: Boolean!
+}
+
+type ExperienceQuestion {
+  id: String
+  label: String
+  value: String
+}
+
+type ExperienceCategoryRelaxation {
+  enabled: Boolean!
+  values: [ExperienceCategoryRelaxationValue]
+}
+
+type ExperienceCategoryRelaxationValue {
+  code: String
+  count: Int
+}
+
+type FormData {
+  age: AgeDetails
+  applicationFee: ApplicationFees
+  education: EducationDetails
+  eligibility: EligibilityDetails
+  experience: ExperienceDetails
+  miscellaneous: MiscellaneousDetails
+  postDescription: PostDescription
+  reservation: ReservationDetails
+  testCenters: TestCenterDetails
+  vacancyId: String
+}
+
+type GenderEligibility {
+  enabled: Boolean!
+  values: [String]
+}
+
+type GenderReservation {
+  enabled: Boolean!
+  posts: [ReservedPosts]
+}
+
+type LanguageEligibility {
+  enabled: Boolean!
+  type: String
+  values: [String]
+}
+
+type LanguageReservation {
+  enabled: Boolean!
+  posts: [ReservedPosts]
+}
+
+type MiscellaneousDetails {
+  customTitle: String
+  questions: [Question]
+  questionsEnabled: String
+}
+
+"Mutation root"
+type Mutation {
+  "Add a new vacancy"
+  addVacancy(newVacancy: VacancyRequestInput): Vacancy
+}
+
+type PersonsWithDisabilityCategories {
+  Hearing_Disability: [String]
+  Locomotor_Disability: [String]
+  Multiple_Disabilities: [String]
+  Neurodevelopmental_Intellectual_Disabilities: [String]
+  Visual_Disability: [String]
+}
+
+type PersonsWithDisabilityEligibility {
+  categories: PersonsWithDisabilityCategories
+  enabled: Boolean!
+}
+
+type PersonsWithDisabilityReservation {
+  backlogPosts: Int
+  categorySplit: Boolean!
+  enabled: Boolean!
+  posts: [ReservedPosts]
+  totalPosts: Int
+}
+
+type PostDescription {
+  details: [PostDetails]
+  enabled: Boolean!
+  selected: [String]
+}
+
+type PostDetails {
+  key: String
+  locked: Boolean!
+  value: String
+  visible: Boolean!
+}
+
+"Query root"
+type Query {
+  "getAllVacancies"
+  getAllVacancies: [Vacancy]
+  "1. Vacancies based on the username"
+  getVacanciesByUsername(username: String!): [Vacancy]
+  "2. Vacancies based on the section"
+  getVacanciesBySection(section: String!): [Vacancy]
+  "3. Vacancies based on both username and section"
+  getVacanciesByUsernameAndSection(username: String!, section: String!): [Vacancy]
+  "getAllClosedVacancy"
+  getAllClosedVacancy: [Vacancy]
+  "getAllVacancyByAdvertisement"
+  getAllVacancyByAdvertisement(advertisementNo: String!): [Vacancy]
+  "getVacancyById"
+  vacancy(vacancyId: String): Vacancy
+}
+
+type Question {
+  acceptableAnswers: [String]
+  answerType: String
+  documentRequirementType: String
+  id: String
+  notes: [String]
+  optionsList: [String]
+  question: String
+  requiredDocumentName: String
+  requirementType: String
+  requiresDocument: Boolean!
+}
+
+type ReservationDetails {
+  category: CategoryReservation
+  gender: GenderReservation
+  language: LanguageReservation
+  pwbd: PersonsWithDisabilityReservation
+  alc: AlcReservation
+}
+
+type AlcReservation {
+  enabled: Boolean!
+  posts: Int
+}
+
+type ReservedPosts {
+  code: String
+  count: Int
+  type: String
+}
+
+type SpecializedExperience {
+  criteria: EducationExperienceCriteria
+  enabled: Boolean!
+}
+
+type TestCenterDetails {
+  allowPreference: Boolean!
+  centers: [String]
+  enabled: Boolean!
+  maxPreferences: Int
+  remarks: String
+}
+
+type Vacancy {
+  advertisementId: String
+  advertisementNo: String
+  createdBy: String
+  "ISO-8601"
+  ageCalculationDate: Date
+  "ISO-8601"
+  closingDate: DateTime
+  "ISO-8601"
+  createdAt: DateTime
+  department: String
+  detailsFilled: Boolean!
+  deployedInStaging: Boolean!
+  deployedInProd: Boolean!
+  "ISO-8601"
+  experienceCalculationDate: Date
+  fileNo: String
+  formData: FormData
+  id: String
+  "ISO-8601"
+  lastEditedAt: DateTime
+  ministry: String
+  noOfPosts: Int
+  "ISO-8601"
+  openingDate: Date
+  organization: String
+  postName: String
+  section: String
+  "ISO-8601"
+  printingDate: DateTime
+  vacancyId: String
+  vacancyNumber: String
+}
+
+input VacancyRequestInput {
+  advertisementId: String
+  advertisementNo: String
+  createdBy: String
+  ageCalculationDate: String
+  closingDate: String
+  department: String
+  detailsFilled: Boolean!
+  experienceCalculationDate: String
+  fileNo: String
+  id: String!
+  ministry: String
+  noOfPosts: Int
+  openingDate: String
+  organization: String
+  postName: String
+  section: String
+  printingDate: String
+  vacancyNumber: String!
+}

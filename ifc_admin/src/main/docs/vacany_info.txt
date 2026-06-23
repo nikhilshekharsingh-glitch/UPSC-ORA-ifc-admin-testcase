@@ -1,0 +1,20 @@
+ {
+      "id": "vac_1769966299664_ej7xx1ugs",
+      "vacancyNumber": "66666666",
+      "ministry": "4",
+      "department": "",
+      "organization": "",
+      "postName": "Senior Software engineer",
+      "noOfPosts": 100,
+      "openingDate": "",
+      "closingDate": "28/02/2026 22:47",
+      "ageCalculationDate": "01/03/2026",
+      "experienceCalculationDate": "01/02/2026",
+      "fileNo": "12345",
+      "advertisementId": "",
+      "advertisementNo": "",
+      "detailsFilled": true,
+      "createdAt": "2026-02-01T17:18:19.665Z",
+      "lastEditedAt": "2026-02-01T17:18:19.665Z",
+      "printingDate": "01/03/2026 22:48"
+    }

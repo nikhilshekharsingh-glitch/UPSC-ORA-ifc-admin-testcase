@@ -1,0 +1,225 @@
+{
+"education": {
+  "essential": {
+    "enabled": true,
+    "criteria": {
+      "ruleId": "root",
+      "condition": "OR",
+      "grouprules": [
+        {
+          "ruleId": "rule_1769966673250_rsplrei06",
+          "condition": "AND",
+          "singlerules": [
+            {
+              "ruleId": "rule_1769966678161_mhe29g0tu",
+              "type": "QUALIFICATION",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>Essential Qualification in B.Tech CS and Mechanical</p>"],
+              "degreeLevel": "Graduation-BE/BTech/AMIE/BSc (Engg)",
+              "degreeName": "Bachelor of Technology (BTech)",
+              "subjectSpecializations": [
+                {
+                  "subject": "Computer Science & Engineering",
+                  "specialization": ["AI", "ML", "DS"],
+                  "mediumOfStudy": ["English", "Hindi", "Bengali"]
+                },
+                {
+                  "subject": "Mechanical Engineering",
+                  "specialization": ["Material"],
+                  "mediumOfStudy": ["English", "Hindi", "Bengali", "Malyalam"]
+                }
+              ],
+              "universities": [
+                "UGC Recognized University",
+                "AICTE Approved Institution",
+                "Deemed University",
+                "IIT/NIT/IIIT",
+                "Central University"
+              ],
+              "division": ""
+            },
+            {
+              "ruleId": "rule_1769966839920_uvfs1shdo",
+              "type": "EXPERIENCE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>5 years of experience of Senior development</p>"],
+              "durationYears": 5,
+              "durationMonths": 0,
+              "experienceDetails": [
+                {
+                  "fieldOfExperience": "Computer Science",
+                  "kindOfExperience": "Senior Developer",
+                  "organizationTypes": []
+                }
+              ],
+              "employmentTypes": [
+                "Teaching Experience",
+                "Research Experience",
+                "Administrative Experience",
+                "Industry Experience",
+                "Clinical Experience",
+                "Field Work Experience",
+                "Other"
+              ],
+              "organizationTypes": ["Government", "Private", "PSU", "Autonomous Body", "University", "Any", "Other"]
+            },
+            {
+              "ruleId": "rule_1769966900656_to2on2htt",
+              "type": "INTERNSHIP",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "durationMonths": 6,
+              "durationDays": 0,
+              "instituteName": ["DDU", "AIMS"],
+              "requiresDocument": false
+            },
+            {
+              "ruleId": "rule_1769966924566_a5ebsagaj",
+              "type": "CERTIFICATE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "certificateName": ["Java Certification", "C++"],
+              "issuingAuthority": ["IIT"],
+              "validityMonths": 3,
+              "requiresDocument": true,
+              "documentRequirementType": "DESIRABLE"
+            },
+            {
+              "ruleId": "rule_1769966973351_o421p9zb3",
+              "type": "DIPLOMA",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "diplomaName": ["DCA"],
+              "issuingAuthority": ["IIT Delhi"],
+              "validityYears": 2,
+              "requiresDocument": false
+            },
+            {
+              "ruleId": "rule_1769966983760_twc65o537",
+              "type": "PROFESSIONAL_REGISTRATION",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "registeredWith": ["Superame Court"],
+              "requiresDocument": false
+            },
+            {
+              "ruleId": "rule_1769966987312_sbqoce5n9",
+              "type": "GATE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "passOutYear": "2010",
+              "subject": ["AI", "ML", "Data Science", "Computer Science"],
+              "validityYears": 2,
+              "requiresDocument": true,
+              "documentRequirementType": "ESSENTIAL"
+            },
+            {
+              "ruleId": "rule_1769966991119_mmxrd17ur",
+              "type": "NET",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "passOutYear": "2017",
+              "subject": ["any"],
+              "validityYears": 2,
+              "requiresDocument": true,
+              "documentRequirementType": "ESSENTIAL"
+            },
+            {
+              "ruleId": "rule_1769966994546_xqr558e49",
+              "type": "CONFERENCE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "minCount": 2,
+              "natureInputMode": "DROPDOWN",
+              "natureOptions": ["national", "internation"],
+              "requiresDocument": false
+            },
+            {
+              "ruleId": "rule_1769966997817_ejyp4h8vr",
+              "type": "PUBLICATION",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "minCount": 2,
+              "natureInputMode": "DROPDOWN",
+              "natureOptions": ["national", "internatiol"],
+              "kindOfAuthorship": ["single"],
+              "requiresDocument": false
+            }
+          ]
+        },
+        {
+          "ruleId": "rule_1769967242642_c3c9iasd4",
+          "condition": "AND",
+          "singlerules": [
+            {
+              "ruleId": "rule_1769967245810_k2mlsp052",
+              "type": "QUALIFICATION",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "degreeLevel": "Graduation-Medical/Dental/Vet/AYUSH",
+              "degreeName": "MBBS",
+              "subjectSpecializations": [
+                { "subject": "General Medicine", "specialization": ["Child Specialist"], "mediumOfStudy": ["English"] },
+                { "subject": "General Surgery", "specialization": ["Surgery"], "mediumOfStudy": ["English"] }
+              ],
+              "universities": ["UGC Recognized University", "AICTE Approved Institution", "Deemed University", "IIT/NIT/IIIT", "Central University"],
+              "division": ""
+            },
+            {
+              "ruleId": "rule_1769967306897_uxmk66pc8",
+              "type": "EXPERIENCE",
+              "requirementType": "ESSENTIAL",
+              "notes": ["<p>note</p>"],
+              "durationYears": 2,
+              "durationMonths": 0,
+              "experienceDetails": [{ "fieldOfExperience": "Medicine", "kindOfExperience": "Surgen", "organizationTypes": [] }],
+              "employmentTypes": ["Teaching Experience", "Research Experience", "Administrative Experience", "Industry Experience", "Clinical Experience", "Field Work Experience", "Other"],
+              "organizationTypes": ["Government", "Private", "PSU", "Autonomous Body", "University", "Any", "Other"]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "desirable": {
+    "enabled": true,
+    "criteria": {
+      "ruleId": "root",
+      "condition": "OR",
+      "grouprules": [
+        {
+          "ruleId": "rule_1769967334720_w58e3m7if",
+          "condition": "AND",
+          "singlerules": [
+            {
+              "ruleId": "rule_1769967335858_ogxohme5g",
+              "type": "QUALIFICATION",
+              "requirementType": "DESIRABLE",
+              "notes": [],
+              "degreeLevel": "Graduation-Law",
+              "degreeName": "LLB",
+              "subjectSpecializations": [
+                { "subject": "Criminal Law", "specialization": ["Criminal Law"], "mediumOfStudy": ["English", "Hindi"] },
+                { "subject": "Corporate Law", "specialization": ["Adviser"], "mediumOfStudy": ["English"] }
+              ],
+              "universities": ["UGC Recognized University", "AICTE Approved Institution", "Deemed University", "IIT/NIT/IIIT", "Central University"],
+              "division": ""
+            },
+            {
+              "ruleId": "rule_1769967378021_6qr6xnjld",
+              "type": "EXPERIENCE",
+              "requirementType": "DESIRABLE",
+              "notes": ["<p>note</p>"],
+              "durationYears": 5,
+              "durationMonths": 0,
+              "experienceDetails": [{ "fieldOfExperience": "Law", "kindOfExperience": "Senior Advisor", "organizationTypes": [] }],
+              "employmentTypes": ["Teaching Experience", "Research Experience", "Administrative Experience", "Industry Experience", "Clinical Experience", "Field Work Experience", "Other"],
+              "organizationTypes": ["Government", "Private", "PSU", "Autonomous Body", "University", "Any", "Other"]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+}

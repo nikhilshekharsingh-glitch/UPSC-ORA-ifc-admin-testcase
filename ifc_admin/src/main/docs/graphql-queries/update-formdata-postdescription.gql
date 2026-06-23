@@ -1,0 +1,29 @@
+mutation updatePosts {
+  updateVacancyPostDescription(
+    vacancyPostDescription : {
+      vacancyId : "vac_1769966299664_ej7xx1ugc"
+      formData : {
+       	postDescription: {
+  enabled: true,
+  selected: ["payScale", "age", "essentialQualification", "desirableQualification", "duty", "probation", "headQuarter", "otherDetails", "anyOtherConditions", "internalRemarks"],
+  details: [
+    { key: "PayScale", value: "<p>fsdjkla</p>", visible: true, locked: true },
+    { key: "Age", value: "<p>fdljks</p>", visible: true, locked: true },
+    { key: "EssentialQualification", value: "<p>fjkldsa</p>", visible: true, locked: true },
+    { key: "DesirableQualification", value: "<p>fajksd</p>", visible: true, locked: true },
+    { key: "Duty", value: "<p>fsnd</p>", visible: true, locked: true },
+    { key: "Probation", value: "<p>fakjldsfaskld</p>", visible: true, locked: true },
+    { key: "HeadQuarter", value: "<p>fasdklj</p>", visible: true, locked: true },
+    { key: "OtherDetails", value: "<p>fkjasdl</p>", visible: true, locked: true },
+    { key: "AnyOtherConditions", value: "<p>jsfkdl</p>", visible: true, locked: true },
+    { key: "InternalRemarks", value: "<p>Internal Remarks</p>", visible: true, locked: true }
+  ]
+}
+      }
+    }
+  ) {
+   
+    vacancyId
+    vacancyNumber
+  }
+}

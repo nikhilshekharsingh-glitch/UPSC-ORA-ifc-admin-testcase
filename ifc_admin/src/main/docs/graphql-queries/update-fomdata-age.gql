@@ -1,0 +1,73 @@
+mutation updateAge {
+  updateVacancyAgeRequirements(
+    vacancyAgeRequirements : {
+      vacancyId : "vac_1769966299664_ej7xx1ugc"
+      formData : {
+        age: {
+  enabled: true,
+  minAge: 18,
+  maxAge: 56,
+  categoryWise: {
+    enabled: true,
+    limits: [
+      { code: "GEN", max: 30 },
+      { code: "OBC", max: 33 },
+      { code: "SC", max: 35 },
+      { code: "ST", max: 35 },
+      { code: "EWS", max: 35 }
+    ]
+  },
+  relaxations: {
+    enabled: true,
+    types: ["govtEmp", "PwBD", "ESM"],
+    pwbd: { mode: "common", years: 10 },
+    governmentEmployee: { mode: "common", years: 5 },
+    exServiceman: { mode: "common", years: 5 }
+  },
+  combinationRules: {
+    enabled: true,
+   grouprules: {
+      ruleId: "root",
+      condition: "OR",
+      singlerules: [
+            {
+              ruleId: "relax_1769966625524_cqic1er1a",
+              type: "PWBD",
+              typeId: "PWBD_COMMON",
+              typeName: "All PwBD Categories",
+              relaxationYears: 10,
+              relaxationMonths: 0,
+              notes: []
+            },
+            {
+              ruleId: "relax_1769966631572_o2jiukvcz",
+              type: "GOVT_EMPLOYEE",
+              typeId: "GOVT_EMP_COMMON",
+              typeName: "All Government Employees",
+              relaxationYears: 5,
+              relaxationMonths: 0,
+              notes: []
+            },
+            {
+              ruleId: "relax_1769966634258_lmbozb2u2",
+              type: "CATEGORY",
+              typeId: "ST",
+              typeName: "ST",
+              relaxationYears: 35,
+              relaxationMonths: 0,
+              notes: []
+            }
+          ]
+        
+      
+    }
+  }
+}
+      }
+    }
+  ) {
+   
+    vacancyId
+    vacancyNumber
+  }
+}

@@ -1,0 +1,24 @@
+mutation addVacancy {
+   addVacancy(newVacancy : {
+    id : "vac_1769966299664_ej7xx1ugb"
+    vacancyNumber : "66666662"
+    advertisementId : "abc"
+    advertisementNo : "123"
+    detailsFilled : false
+    ministry: "4",
+    department : "100",
+    organization : "200",
+    postName : "Sr Sw dev",
+    noOfPosts : 10,
+    fileNo : "File123"
+    openingDate : "28/02/2026"
+    closingDate: "31/03/2026 23:59"
+    ageCalculationDate : "15/03/2026"
+    experienceCalculationDate : "15/03/2026"
+    printingDate : "02/02/2026 10:00"
+    
+  })  {
+    vacancyId
+    vacancyNumber
+  }
+}
